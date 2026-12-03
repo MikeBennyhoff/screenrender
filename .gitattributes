@@ -1,0 +1,6 @@
+# The C# sources are concatenated and compiled at runtime by lib\SrBuild.ps1, so keep
+# line endings predictable rather than whatever a given checkout decides.
+* text=auto eol=lf
+*.cmd text eol=crlf
+*.ico binary
+*.png binary

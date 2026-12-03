@@ -1,0 +1,70 @@
+{
+  "OutputDir": "{Pictures}\\ScreenRender",
+  "FileNameFormat": "yyyyMMdd-HHmmss",
+
+  "FontFamily": "Segoe UI",
+
+  "ArrowColor": "#15803D",
+  "ArrowWidth": 5,
+  "ArrowOutline": false,
+
+  "BoxColor": "#15803D",
+  "BoxWidth": 3,
+
+  "HighlightColor": "#FFEB3B",
+  "HighlightAlpha": 0.35,
+  "HighlightAdaptive": true,
+
+  "BadgeColor": "#15803D",
+  "BadgeRadius": 16,
+
+  "TextColor": "#FFFFFF",
+  "TextSize": 14,
+  "TextBackground": "#15803D",
+
+  "RedactMode": "solid",
+  "RedactBlock": 16,
+  "RedactColor": "#111111",
+
+  "_comment_band": "Caption band: a titled strip added above or below the image at save time. Off by default.",
+  "BandPosition": "none",
+  "BandBackground": "#1E1E1E",
+  "BandColor": "#FFFFFF",
+  "BandTextSize": 18,
+  "BandBold": true,
+  "BandPadding": 12,
+  "BandAlign": "left",
+  "BandShowStep": true,
+
+  "_comment_border": "Border: a frame around the finished image (outside the caption band, inside the shadow). Set BorderWidth to 0 to switch it off. BorderRadius rounds the corners.",
+  "BorderWidth": 1,
+  "BorderColor": "#8C8C8C",
+  "BorderRadius": 0,
+
+  "_comment_hotkeys": "Comma-separated preference lists - the first key not already owned by another app wins. PrintScreen is usually held by whatever other capture tool is installed (Greenshot, ShareX, Snagit), so a fallback is listed after it. Examples: 'F9', 'Ctrl+Shift+S', 'Alt+F12', 'Insert'.",
+  "HotkeyRegion": "PrintScreen, F9",
+  "HotkeyWindow": "Shift+PrintScreen, Shift+F9",
+  "HotkeyFull": "Ctrl+PrintScreen, Ctrl+F9",
+
+  "_comment_clipboard": "Clipboard: every save also puts the image on the Windows clipboard, ready to paste into Word/Outlook/Teams. Set false on a profile if you would rather it left your clipboard alone.",
+
+  "Profiles": {
+    "default": {
+      "Clipboard": true
+    },
+    "email": {
+      "MaxWidth": 1200,
+      "Shadow": true,
+      "Corner": 6,
+      "Clipboard": true
+    },
+    "training": {
+      "OutputDir": "{Pictures}\\ScreenRender\\Training",
+      "MaxWidth": 0,
+      "Shadow": false,
+      "StepsFile": true,
+      "BandPosition": "none",
+      "Clipboard": true
+    }
+  }
+}

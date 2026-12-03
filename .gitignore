@@ -1,0 +1,24 @@
+# Last-used editor choices (colour, thickness, redact mode). Machine-local, rewritten on
+# every save — not a setting anyone curates.
+state.json
+
+# Generated from MakeIconBitmap by `srui -InstallStartup`. Rebuilt on demand, and it
+# changes whenever the icon drawing changes, so tracking it just makes noise.
+ScreenRender.ico
+
+# Captures never belong in here, but guard against an -Out that lands in the tool folder.
+*.png
+*.mp4
+*.wav
+*.mp3
+!examples/*.png
+
+*.log
+
+*.srx.json
+steps.md
+steps.md.bak
+narration.json
+*.docx
+*.pptx
+*.mp4

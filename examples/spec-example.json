@@ -1,0 +1,8 @@
+[
+  { "type": "redact",    "rect": [40, 40, 300, 22], "mode": "solid" },
+  { "type": "highlight", "rect": [40, 100, 420, 40] },
+  { "type": "box",       "rect": [60, 200, 380, 90] },
+  { "type": "arrow",     "from": [600, 420], "to": [430, 250] },
+  { "type": "badge",     "n": 1, "at": [610, 428] },
+  { "type": "text",      "at": [60, 320], "text": "Annotations authored as JSON" }
+]
