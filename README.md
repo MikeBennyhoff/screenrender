@@ -1,5 +1,10 @@
 # ScreenRender
 
+**What it does:** Windows screen capture with arrows, numbered callouts and redaction.  
+**Who it is for:** Anyone who writes emails, tickets or training steps with screenshots.  
+**Install:** download the zip from the [Releases page](https://github.com/MikeBennyhoff/screenrender/releases/latest) and unzip it. Needs PowerShell 7.  
+**More:** [Free tools](https://bps-corp.com/Free/Tools). SQL Server audits, monitoring and AI tools: [Bennyhoff Products and Services](https://bps-corp.com).
+
 **Bennyhoff Screen Capture** for Windows.
 
 Screen capture with arrows, numbered callouts and real redaction — built for
